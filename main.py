@@ -1,8 +1,9 @@
 import os
 
+# Polish pass: tightened the setup so the toddler's triumph lands faster.
 LINE = (
-    "Sorry I'm late — I got stuck behind a man teaching his toddler "
-    "to parallel park a shopping trolley, and honestly, the kid was doing great."
+    "Sorry I'm late — I was stuck behind a dad teaching his toddler "
+    "to parallel-park a shopping trolley. Honestly? The kid nailed it."
 )
 
 
